@@ -4,7 +4,7 @@ let para=document.getElementById('description')
 let button=document.getElementById('button')
 let div=document.getElementById('div');
 let div1=document.getElementById('div1')
-async function displaytoday() {`https://api.nasa.gov/planetary/apod?api_key=${'b2rTgLApW9BFLpiNPfIbjhBOhE0As7HdPMS9bh3d'}&date=${today[0]}`
+async function displaytoday() {`https://api.nasa.gov/planetary/apod?api_key=${'YOUR_APIKEY'}&date=${today[0]}`
     let res=await fetch();
     let data=await res.json()
     image.setAttribute('src',data.hdurl);
@@ -16,7 +16,7 @@ function pressbutton(){
     div.innerHTML=''
     div1.innerHTML=''
     let s=0;
-    fetch(`https://api.nasa.gov/planetary/apod?api_key=b2rTgLApW9BFLpiNPfIbjhBOhE0As7HdPMS9bh3d&count=100`)
+    fetch(`https://api.nasa.gov/planetary/apod?api_key=YOUR_APIKEY`)
     .then((res)=>res.json())
     .then((data)=>{
         // console.log(data[0].explanation)
